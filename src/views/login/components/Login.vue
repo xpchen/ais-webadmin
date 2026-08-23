@@ -78,12 +78,12 @@
       </el-form-item>
     </el-form>
 
-    <div flex-center gap-10px>
+    <!-- <div flex-center gap-10px>
       <el-text size="default">{{ t("login.noAccount") }}</el-text>
       <el-link type="primary" underline="never" @click="toOtherForm('register')">
         {{ t("login.reg") }}
       </el-link>
-    </div>
+    </div> -->
 
     <!-- 第三方登录 -->
     <div class="third-party-login">
@@ -133,8 +133,8 @@ const captchaBase64 = ref();
 const rememberMe = AuthStorage.getRememberMe();
 
 const loginFormData = ref<LoginFormData>({
-  username: "admin",
-  password: "123456",
+  username: "",
+  password: "",
   captchaKey: "",
   captchaCode: "",
   rememberMe,

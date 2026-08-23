@@ -70,6 +70,12 @@ export const constantRoutes: RouteRecordRaw[] = [
         component: () => import("@/views/demo/detail.vue"),
         meta: { title: "详情页缓存", icon: "user", hidden: true, keepAlive: true },
       },
+      {
+        path: "/insurance/policy/detail/:id(\\d+)",
+        name: "policyDetail",
+        component: () => import("@/views/insurance/policy/detail.vue"),
+        meta: { title: "保单详情页", icon: "user", hidden: true, keepAlive: true },
+      },
     ],
   },
 ];

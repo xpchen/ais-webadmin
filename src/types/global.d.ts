@@ -20,6 +20,7 @@ declare global {
    * 分页响应对象
    */
   interface PageResult<T> {
+    extra: any;
     /** 数据列表 */
     list: T;
     /** 总数 */
